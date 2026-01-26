@@ -1,24 +1,34 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package Controller;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-/**
- *
- * @author gabri
- */
+
 public class ConexaoBD {
-    private static final String URL =
-        "jdbc:sqlserver://localhost:49723;" +
-        "databaseName=ControleAluguel;" +
-        "encrypt=true;" +
-        "trustServerCertificate=true;";
-    private static final String USER = "admin";
-    private static final String PASSWORD = "1234";
+
+    static {
+        try {
+            Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
+            System.out.println("✅ Driver SQL Server carregado");
+        } catch (ClassNotFoundException e) {
+            throw new RuntimeException("❌ Driver SQL Server NÃO encontrado", e);
+        }
+    }
+
+    private static final String URL = getEnv("DB_URL");
+    private static final String USER = getEnv("DB_USER");
+    private static final String PASSWORD = getEnv("DB_PASSWORD");
+
+
     public static Connection conectar() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
+    
+    private static String getEnv(String key) {
+        String value = System.getenv(key);
+        if (value == null || value.isEmpty()) {
+            throw new RuntimeException("❌ Variável de ambiente não definida: " + key);
+        }
+        return value;
+    }    
 }
