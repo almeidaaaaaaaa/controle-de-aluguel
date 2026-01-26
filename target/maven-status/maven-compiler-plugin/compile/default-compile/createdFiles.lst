@@ -1,4 +1,7 @@
-Controller\ConexaoBD.class
+Servlet\InquilinoServlet.class
+Controller\InquilinoDAO.class
 com\mycompany\controlealuguel\JakartaRestConfiguration.class
 com\mycompany\controlealuguel\resources\JakartaEE8Resource.class
+Controller\ConexaoBD.class
+Model\Inquilino.class
 TesteConexao.class
