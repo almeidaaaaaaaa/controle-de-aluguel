@@ -1,7 +1,10 @@
-Servlet\InquilinoServlet.class
-Controller\InquilinoDAO.class
+Model\TipoConta.class
+Model\BaseEntity.class
 com\mycompany\controlealuguel\JakartaRestConfiguration.class
 com\mycompany\controlealuguel\resources\JakartaEE8Resource.class
+Model\PagamentoAluguel.class
+Model\Conta.class
 Controller\ConexaoBD.class
 Model\Inquilino.class
-TesteConexao.class
+Model\Contrato.class
+Model\IndiceIgpm.class

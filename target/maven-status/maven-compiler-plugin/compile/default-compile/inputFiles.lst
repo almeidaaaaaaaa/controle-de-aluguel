@@ -1,7 +1,10 @@
-C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Controller\InquilinoDAO.java
 C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Controller\ConexaoBD.java
-C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\TesteConexao.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\IndiceIgpm.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\Conta.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\Contrato.java
 C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\com\mycompany\controlealuguel\resources\JakartaEE8Resource.java
-C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Servlet\InquilinoServlet.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\TipoConta.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\BaseEntity.java
 C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\com\mycompany\controlealuguel\JakartaRestConfiguration.java
 C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\Inquilino.java
+C:\Users\gabri\OneDrive\Documents\NetBeansProjects\ControleAluguel\src\main\java\Model\PagamentoAluguel.java
